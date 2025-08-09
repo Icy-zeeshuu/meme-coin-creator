@@ -1,0 +1,14 @@
+<svg width="200" height="50" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .text {
+      font-family: 'Comic Sans MS', 'Chalkduster', 'cursive';
+      font-size: 30px;
+      fill: #8A2BE2;
+    }
+    .cat {
+      font-size: 30px;
+    }
+  </style>
+  <text x="10" y="35" class="text">SolanaCat</text>
+  <text x="160" y="35" class="cat">😺</text>
+</svg>
